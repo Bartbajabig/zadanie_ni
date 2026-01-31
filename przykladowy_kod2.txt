@@ -1,0 +1,17 @@
+double wartosc = 24.75;
+CultureInfo[] kultury =
+{
+    new CultureInfo("pl-PL"),
+    new CultureInfo("en-GB"),
+    new CultureInfo("zh-CN"),
+    new CultureInfo("ja-JP"),
+};
+
+foreach (CultureInfo z in kultury)
+{
+    string wynik = wartosc.ToString("C", z);
+    Console.WriteLine(z.Name);
+    Console.WriteLine(wynik);
+
+}
+Console.WriteLine();
